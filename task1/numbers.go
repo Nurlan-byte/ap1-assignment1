@@ -5,7 +5,6 @@ import (
 	"strings"
 )
 
-// Factorize returns n written as a product of prime powers, e.g. "360 = 2^3 * 3^2 * 5".
 func Factorize(n int) string {
 	if n < 2 {
 		return strconv.Itoa(n) + " has no prime factors"
@@ -31,8 +30,6 @@ func Factorize(n int) string {
 	return strconv.Itoa(n) + " = " + strings.Join(parts, " * ")
 }
 
-// IsPerfect reports whether the sum of the proper divisors of n equals n.
-// Divisors are taken in pairs (i, n/i), so the loop stops at sqrt(n).
 func IsPerfect(n int) bool {
 	if n < 2 {
 		return false
@@ -50,8 +47,6 @@ func IsPerfect(n int) bool {
 	return sum == n
 }
 
-// IsArmstrong reports whether n equals the sum of its digits,
-// each raised to the number of digits.
 func IsArmstrong(n int) bool {
 	if n < 0 {
 		return false
